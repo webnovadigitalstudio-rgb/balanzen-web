@@ -29,7 +29,7 @@ Portada, selector «Cafè o matcha?» amb balança, carta en mosaic (obrador, be
 
 ## Pendents (demanar-ho a Balanzen)
 
-1. **Fotos de premsa a substituir**: `local-tarragona` i `obrador` (La Ciutat), `matcha` i `interior-tarragona` (BdeViajes). Són de tercers, i abans de publicar s'han de canviar per fotos pròpies. La resta són de l'Instagram de @balanzen.
+1. **Fotos**: totes són de l'Instagram de @balanzen (les 12 publicacions que es veuen sense iniciar sessió), i la de l'obrador és d'una publicació de @andreagarte (vitrina d'Escaldes). Les fotos de premsa del primer esborrany es van treure el 7/12/2026. Falten fotos pròpies del local de l'avinguda Tarragona (façana, terrassa, interior) i d'un matcha servit. Ara aquest local surt amb el cartell del seu Market.
 2. **Logo vectorial original**: la «b» i el wordmark són un redibuix (Outfit 700 + 100).
 3. **Carta amb preus**, els sabors del matcha i l'origen del cafè (torrador). Ara no surt cap preu.
 4. **Pilates**: horaris, preus i sistema de reserva. Ara el botó obre un DM d'Instagram (`ig.me/m/balanzen`).
