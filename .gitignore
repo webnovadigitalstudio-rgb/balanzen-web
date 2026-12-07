@@ -1,0 +1,4 @@
+_fonts/
+node_modules/
+*.png
+!img/*.png
